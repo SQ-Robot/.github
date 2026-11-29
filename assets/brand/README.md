@@ -12,6 +12,7 @@ Public brand assets for the SQ Robot organization profile and community pages.
 | `roadmap.svg` | Public roadmap diagram; no dates or completion percentages |
 | `badge-status.svg` | Static status badge: active development |
 | `badge-focus.svg` | Static focus badge: Squad |
+| `avatar-temporary.svg` / `avatar-temporary.png` | Optional temporary text mark for manual organization-avatar review; not applied automatically |
 
 ## Usage
 
