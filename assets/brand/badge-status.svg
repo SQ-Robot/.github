@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="28" role="img" aria-label="STATUS: ACTIVE DEVELOPMENT">
+<rect width="250" height="28" rx="6" fill="#0B1B31"/>
+<rect x="92" width="158" height="28" rx="6" fill="#38BDF8"/>
+<rect x="86" width="12" height="28" fill="#38BDF8"/>
+<text x="46" y="18.5" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" fill="#CBD5E1">STATUS</text>
+<text x="171" y="18.5" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#06111F">ACTIVE DEVELOPMENT</text>
+</svg>
